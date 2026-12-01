@@ -1,14 +1,14 @@
-[![Go Report Card](https://goreportcard.com/badge/github.com/krakend/krakend-cors)](https://goreportcard.com/report/github.com/krakend/krakend-cors)  [![GoDoc](https://godoc.org/github.com/krakend/krakend-cors?status.svg)](https://godoc.org/github.com/krakend/krakend-cors)
+[![Go Report Card](https://goreportcard.com/badge/github.com/krakend/krakend-cors)](https://goreportcard.com/report/github.com/krakend/krakend-cors)  [![Go Reference](https://pkg.go.dev/badge/github.com/krakend/krakend-cors/v3.svg)](https://pkg.go.dev/github.com/krakend/krakend-cors/v3)
 
 KrakenD CORS
 ====
 
-A set of building blocks for instrumenting [KrakenD](http://www.krakend.io) gateways
+CORS support for [KrakenD](https://www.krakend.io) and the [Lura Project](https://luraproject.org/). See the [documentation](https://www.krakend.io/docs/service-settings/cors/).
 
 ## Available flavours
 
-1. [mux](github.com/krakend/krakend-cors/blob/master/mux) Mux based handlers
-2. [gin](github.com/krakend/krakend-cors/blob/master/gin) Gin based handlers
+1. [mux](mux) Mux based handlers
+2. [gin](gin) Gin based handlers
 
 Check the tests and the documentation for more details
 
